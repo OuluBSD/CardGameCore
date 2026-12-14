@@ -6,7 +6,7 @@ Generic card game engine for [Ultimate++](https://www.ultimatepp.org): cards, ga
 card art rendering, and a reference strategy-advisor client and server. Card games such as
 Hearts in [UppGame](https://github.com/OuluBSD/UppGame) build on it.
 
-Status: being extracted from UppGame. Planned packages:
+Packages (moved from UppGame, see PROVENANCE.md):
 
 | Package | What it is |
 |---|---|
@@ -16,4 +16,14 @@ Status: being extracted from UppGame. Planned packages:
 | `tests/CardGameTest` | Unit tests for CardGame. |
 
 Build with [UppBuilder](https://github.com/OuluBSD/UppBuilder) on top of
-[BazaarCore](https://github.com/OuluBSD/BazaarCore).
+[BazaarCore](https://github.com/OuluBSD/BazaarCore):
+
+```sh
+uppbuilder CardGameTest --bazaarcore ~/OuluBSD/BazaarCore && bin/CardGameTest
+```
+
+Repositories that use these packages add this repository as an assembly root, for example
+`uppbuilder Hearts -a ~/OuluBSD/CardGameCore/uppsrc`.
+
+`GameState` currently implements Hearts trick rules (suit following, hearts breaking, points);
+making it rule-agnostic is future work.
