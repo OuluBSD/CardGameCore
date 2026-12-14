@@ -1,5 +1,7 @@
 # CardGameCore
 
+[![CI](https://github.com/OuluBSD/CardGameCore/actions/workflows/ci.yml/badge.svg)](https://github.com/OuluBSD/CardGameCore/actions/workflows/ci.yml)
+
 > Part of the OuluBSD U++ ecosystem. For an overview of all repositories and how they depend on each other, see [OuluBSD/Map](https://github.com/OuluBSD/Map).
 
 Generic card game engine for [Ultimate++](https://www.ultimatepp.org): cards, game state,
@@ -14,6 +16,7 @@ Packages (moved from UppGame, see PROVENANCE.md):
 | `uppsrc/CardRender` | Card art rendering helpers. |
 | `uppsrc/CardGameClient`, `uppsrc/CardGameServer` | Reference strategy-advisor client and server. |
 | `tests/CardGameTest` | Unit tests for CardGame. |
+| `tests/CardRenderCheck` | Headless checks for CardRender. |
 
 Build with [UppBuilder](https://github.com/OuluBSD/UppBuilder) on top of
 [BazaarCore](https://github.com/OuluBSD/BazaarCore):

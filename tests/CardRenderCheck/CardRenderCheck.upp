@@ -1,0 +1,12 @@
+description "Headless checks for CardRender\377";
+
+uses
+	Core,
+	Draw,
+	CardRender;
+
+file
+	main.cpp;
+
+mainconfig
+	"" = "";
